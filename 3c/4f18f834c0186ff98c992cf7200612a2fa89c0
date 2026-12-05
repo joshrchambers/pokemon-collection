@@ -1,0 +1,14 @@
+cards.js
+  h_aa021da00d8ae8 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3c4f18f834c0186ff98c992cf7200612a2fa89c0",
+  "prompts": {},
+  "humans": {
+    "h_aa021da00d8ae8": {
+      "author": "Josh <joshchambers85@yahoo.com>"
+    }
+  }
+}
